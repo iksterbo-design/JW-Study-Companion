@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="JW Study Companion emblem">
+  <rect x="1" y="1" width="62" height="62" fill="#fdfbf7" stroke="#1f1916" stroke-width="1.5"/>
+  <path d="M8 16h22v34H11.2A3.2 3.2 0 0 1 8 46.8V16z" fill="#f7f3eb" stroke="#1f1916" stroke-width="1.5"/>
+  <path d="M56 16H34v34h18.8A3.2 3.2 0 0 0 56 46.8V16z" fill="#f7f3eb" stroke="#1f1916" stroke-width="1.5"/>
+  <path d="M32 16v34" stroke="#9e7b47" stroke-width="2"/>
+  <path d="M13 24h12M13 30h12M13 36h8M39 24h12M39 30h12M39 36h8" stroke="#1f1916" stroke-width="1" stroke-linecap="square"/>
+  <path d="M24 14.5c2.4 2 5.2 3 8 3s5.6-1 8-3" fill="none" stroke="#9e7b47" stroke-width="1.25"/>
+</svg>
