@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --check scripts/ai-bridge.js && node --check scripts/db-vault.js && node --check scripts/stream-renderer.js && node --check scripts/ui-controls.js && node --check sw.js"
   },
   "keywords": [],
   "author": "",
